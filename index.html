@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khai báo thông tin phòng 4 người</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0f2f5;
+    }
+    header {
+      background: #2563eb;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+    }
+    header h1 {
+      margin: 0;
+    }
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    fieldset {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      margin-bottom: 2rem;
+      padding: 1.5rem;
+    }
+    legend {
+      font-weight: bold;
+      color: #2563eb;
+    }
+    label {
+      display: block;
+      margin-top: 1rem;
+      font-weight: 600;
+    }
+    input, select {
+      width: 100%;
+      padding: 0.5rem;
+      margin-top: 0.25rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    button {
+      margin-top: 1.5rem;
+      padding: 0.75rem 1.5rem;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1e40af;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Thông tin cá nhân phòng 4 người</h1>
+    <p>Điền đầy đủ thông tin cá nhân của từng thành viên</p>
+  </header>
+
+  <div class="container">
+    <form id="roomForm">
+      <fieldset>
+        <legend>Người 1</legend>
+        <label>Họ và tên</label>
+        <input type="text" name="name1" required />
+        <label>Số điện thoại</label>
+        <input type="tel" name="phone1" required />
+        <label>Địa chỉ</label>
+        <input type="text" name="address1" />
+        <label>Trường học</label>
+        <input type="text" name="school1" />
+        <label>Ngành học</label>
+        <input type="text" name="major1" />
+      </fieldset>
+
+      <fieldset>
+        <legend>Người 2</legend>
+        <label>Họ và tên</label>
+        <input type="text" name="name2" required />
+        <label>Số điện thoại</label>
+        <input type="tel" name="phone2" required />
+        <label>Địa chỉ</label>
+        <input type="text" name="address2" />
+        <label>Trường học</label>
+        <input type="text" name="school2" />
+        <label>Ngành học</label>
+        <input type="text" name="major2" />
+      </fieldset>
+
+      <fieldset>
+        <legend>Người 3</legend>
+        <label>Họ và tên</label>
+        <input type="text" name="name3" required />
+        <label>Số điện thoại</label>
+        <input type="tel" name="phone3" required />
+        <label>Địa chỉ</label>
+        <input type="text" name="address3" />
+        <label>Trường học</label>
+        <input type="text" name="school3" />
+        <label>Ngành học</label>
+        <input type="text" name="major3" />
+      </fieldset>
+
+      <fieldset>
+        <legend>Người 4</legend>
+        <label>Họ và tên</label>
+        <input type="text" name="name4" required />
+        <label>Số điện thoại</label>
+        <input type="tel" name="phone4" required />
+        <label>Địa chỉ</label>
+        <input type="text" name="address4" />
+        <label>Trường học</label>
+        <input type="text" name="school4" />
+        <label>Ngành học</label>
+        <input type="text" name="major4" />
+      </fieldset>
+
+      <button type="submit">Lưu thông tin</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('roomForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thông tin đã được lưu tại trình duyệt (demo).');
+    });
+  </script>
+</body>
+</html>
